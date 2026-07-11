@@ -60,7 +60,7 @@ Successful ping requests across different subnets confirming the router is activ
 * **DNS Resolution:** Verified the configuration of A-records on the DNS server.  
   ![DNS Records](images/DNS-records.png)
 * **Web Server Access:** Clients successfully load the enterprise intranet page using the domain name `http://webserver.com`.  
-  ![Web Server Access](images/webserver.jpg)
+  ![Web Server Access](images/webserver.png)
 
 ### 4. Remote Management (Telnet)
 Clients can successfully initiate remote Telnet sessions to network devices for administration. The image below also demonstrates the security policy kicking in when attempting to Telnet *out* from SW1.
